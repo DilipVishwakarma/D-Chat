@@ -1,0 +1,1 @@
+.\gradlew.bat --no-daemon assembleDebug --stacktrace

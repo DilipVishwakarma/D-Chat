@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+android/local.properties
+/vendor/
+/android/.gradle/
+/android/build/
+/android/app/build/
+/bootstrap/cache/*.php
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/views/
+/storage/logs/
